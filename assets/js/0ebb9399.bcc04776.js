@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunksummerz||=[]).push([[105140],{610135(a){a.exports=JSON.parse('{"tag":{"label":"macOS","permalink":"/blog/tags/mac-os","allTagsPath":"/blog/tags","count":1,"unlisted":false},"listMetadata":{"permalink":"/blog/tags/mac-os","page":1,"postsPerPage":10,"totalPages":1,"totalCount":1,"blogDescription":"Blog","blogTitle":"\ube14\ub85c\uadf8"}}')}}]);
